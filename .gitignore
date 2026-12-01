@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+ai_keys.txt
+cypher_queries.txt
+console_gemini.log
+explore.log
+natural_language__to__query.txt
+Neo4j-b1eb2199-Created-2026-11-29.txt

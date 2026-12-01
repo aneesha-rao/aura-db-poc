@@ -1,0 +1,12 @@
+
+{
+  "mcpServers": {
+    "neo4j-local": {
+      "type": "stdio",
+      "command": "C:\\Users\\ANEESHA RAO A\\Documents\\AuraDB\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\ANEESHA RAO A\\Documents\\AuraDB\\server.py"
+      ]
+    }
+  }
+}
