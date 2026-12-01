@@ -1,5 +1,6 @@
 .env
 .venv/
+.vscode/
 __pycache__/
 ai_keys.txt
 cypher_queries.txt
